@@ -28,17 +28,20 @@ weights: # Assignment, high level
 
 # To specify weights for the predefined clauses
 # No  Clause                             Info
-# 0   instructorSingleCourseAtATime      Instructor can have only course in a given segment and slot.
-# 1   classroomSingleCourseAtATime     
-# 2   programSingleCoreCourseAtATime
-# 3   minorInMinorTime
-# 4   exactlyOneSlotPerCourse
-# 5   exactlyOneInstructorPerCourse
-# 6   exactlyOneSegmentPerCourse
-# 7   exactlyOneIsMinorPerCourse
-# 8   exactlyOneClassroomPerCourse
-# 9   coreInMorningTime
-# 10  programAtMostOneOfCoreOrElective
+# 0   instructorSingleCourseAtATime      Instructor can have only one course in a given segment and slot.
+# 1   classroomSingleCourseAtATime       Classroom can have only one course in a given segment and slot.
+# 2   programSingleCoreCourseAtATime     No program can have two core courses with an intersecting schedule.
+# 3   minorInMinorTime                   A minor course must be given a minor slot and vice-versa.
+# 4   exactlyOneSlotPerCourse            A course must be given exactly one Slot.
+# 5   exactlyOneInstructorPerCourse      A course must be given exactly one Instructor.
+# 6   exactlyOneSegmentPerCourse         A course must be given exactly one Segment.
+# 7   exactlyOneIsMinorPerCourse         A course must be given exactly one IsMinor value.
+# 8   exactlyOneClassroomPerCourse       A course must be given exactly one Classroom.
+# 9   coreInMorningTime                  A core course must be scheduled in a morning slot.
+# 10  electiveInNonMorningTime           An elective course must be scheduled in a non morning slot.
+# 11  programAtMostOneOfCoreOrElective   A course can be applicable to a program as a core or elective, not both.
+
+# Note - a morning slot is any slot where every time period has a start time before 13:00.
 
 # Here specify the predefined clause number and their corresponding weight
 # The default value, if not specified is -1 (Hard clause)
