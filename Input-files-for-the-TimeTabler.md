@@ -108,7 +108,7 @@ CS102,30,B,16,Yes,No,No,Elective,No,Core,CL1,A
 ## Custom constraints
 
 The custom constraints can be specified in another file.
-The grammar for custom constraint specification is given here.
+The grammar for custom constraint specification is given [here](Grammar-for-specification-of-custom-constraints).
 
 ## Output CSV file
 
