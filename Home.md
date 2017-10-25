@@ -1,1 +1,1 @@
-Welcome to the time-tabling wiki!
+Welcome to the Timetabler wiki!
